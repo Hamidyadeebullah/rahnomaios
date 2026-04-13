@@ -1,0 +1,136 @@
+{
+  "project_info": {
+    "project_number": "560211369014",
+    "project_id": "anil-usyan-firebase",
+    "storage_bucket": "anil-usyan-firebase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:560211369014:android:fcfc23093f5fee6bd68c97",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "560211369014-7s632lej9pjg431se5ttpqsq8jpgsbuc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.flutter_application_1",
+            "certificate_hash": "33426c435e154cebf20b340d6517aed38e78505c"
+          }
+        },
+        {
+          "client_id": "560211369014-k5cv8fmr4pqrmaudfp2he5lf4phu5sml.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.flutter_application_1",
+            "certificate_hash": "25d5e060adfb7544451fddf231275bcab609acd8"
+          }
+        },
+        {
+          "client_id": "560211369014-q4u4b3459jhod69j4ehq241ikr4clgm0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.flutter_application_1",
+            "certificate_hash": "c36c54bbb540d51bbe0a3616ac04354c9717cab5"
+          }
+        },
+        {
+          "client_id": "560211369014-01kmel1kja9abhr16j3gso7aicon40t3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZ4r3WixzjLyyfLZnHXHNXbPM1Tqd1vDo"
+        },
+        {
+          "current_key": "AIzaSyAA7yl8rtHKJixpsz6flzI--gvheSpFes4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "560211369014-01kmel1kja9abhr16j3gso7aicon40t3.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "560211369014-03ce03uodgldbd8td97ud3fc7h22lndu.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.rahnoma.app"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:560211369014:android:a080354bfb928b09d68c97",
+        "android_client_info": {
+          "package_name": "com.rahnoma.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "560211369014-k65jdf71241p74o1hg3mvbm9j3bn7ml7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.rahnoma.app",
+            "certificate_hash": "25d5e060adfb7544451fddf231275bcab609acd8"
+          }
+        },
+        {
+          "client_id": "560211369014-o7buika6rdf2hq8gg0dd54kkt1png0ge.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.rahnoma.app",
+            "certificate_hash": "c36c54bbb540d51bbe0a3616ac04354c9717cab5"
+          }
+        },
+        {
+          "client_id": "560211369014-pfdsvucrok0e662a72c62a4aifc6e5b6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.rahnoma.app",
+            "certificate_hash": "33426c435e154cebf20b340d6517aed38e78505c"
+          }
+        },
+        {
+          "client_id": "560211369014-01kmel1kja9abhr16j3gso7aicon40t3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZ4r3WixzjLyyfLZnHXHNXbPM1Tqd1vDo"
+        },
+        {
+          "current_key": "AIzaSyAA7yl8rtHKJixpsz6flzI--gvheSpFes4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "560211369014-01kmel1kja9abhr16j3gso7aicon40t3.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "560211369014-03ce03uodgldbd8td97ud3fc7h22lndu.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.rahnoma.app"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

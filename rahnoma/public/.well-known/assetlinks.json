@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.rahnoma.app",
+      "sha256_cert_fingerprints": [
+        "85:72:13:00:1B:E7:B8:A6:CB:3F:24:5B:4D:1B:05:E5:DA:07:5D:E2:63:BD:ED:DF:30:7F:27:76:CB:2D:F1:03"
+      ]
+    }
+  }
+]

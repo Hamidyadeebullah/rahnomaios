@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>560211369014-03ce03uodgldbd8td97ud3fc7h22lndu.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.560211369014-03ce03uodgldbd8td97ud3fc7h22lndu</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>560211369014-7s632lej9pjg431se5ttpqsq8jpgsbuc.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyBu_HX84a503z7ambwzj6Erut3pWDsBFlY</string>
+	<key>GCM_SENDER_ID</key>
+	<string>560211369014</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.rahnoma.app</string>
+	<key>PROJECT_ID</key>
+	<string>anil-usyan-firebase</string>
+	<key>STORAGE_BUCKET</key>
+	<string>anil-usyan-firebase.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:560211369014:ios:cd029f1186156ee1d68c97</string>
+	
+</dict>
+</plist>

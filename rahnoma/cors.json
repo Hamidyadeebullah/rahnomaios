@@ -1,0 +1,13 @@
+[
+  {
+    "origin": [
+      "http://localhost:*",
+      "https://anil-usyan-firebase.web.app",
+      "https://anil-usyan-firebase.firebaseapp.app",
+      "https://anil-usyan-firebase.firebasestorage.app",
+      "http://localhost:5000"],
+    "method": ["GET", "HEAD", "OPTIONS"],
+    "responseHeader": ["Content-Type"],
+    "maxAgeSeconds": 3600
+  }
+]

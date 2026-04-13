@@ -1,0 +1,37 @@
+{
+  "functions": {
+    "source": "functions",
+    "runtime": "nodejs20"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "anil-usyan-firebase",
+          "appId": "1:560211369014:android:fcfc23093f5fee6bd68c97",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "anil-usyan-firebase",
+          "configurations": {
+            "android": "1:560211369014:android:fcfc23093f5fee6bd68c97",
+            "ios": "1:560211369014:ios:49161c1ba6e6aa1dd68c97",
+            "macos": "1:560211369014:ios:49161c1ba6e6aa1dd68c97",
+            "web": "1:560211369014:web:2468731f7787987bd68c97",
+            "windows": "1:560211369014:web:978a96e5823e372dd68c97"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}

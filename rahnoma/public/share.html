@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rahnoma - Real Estate</title>
+    <script>
+        window.onload = function() {
+            var userAgent = navigator.userAgent || navigator.vendor || window.opera;
+            var isIOS = /iPad|iPhone|iPod/.test(userAgent) && !window.MSStream;
+            var isAndroid = /android/i.test(userAgent);
+
+            var playStoreLink = "https://play.google.com/store/apps/details?id=com.rahnoma.app";
+            var appStoreLink = "https://apps.apple.com/app/id6760506401"; // We will update this later when Apple gives you an ID
+            var fallbackWebsite = "https://rahnomaofficial.com"; 
+
+            if (isIOS) {
+                window.location.href = appStoreLink;
+            } else if (isAndroid) {
+                window.location.href = playStoreLink;
+            } else {
+                window.location.href = fallbackWebsite;
+            }
+        };
+    </script>
+</head>
+<body style="text-align: center; font-family: sans-serif; padding-top: 50px;">
+    <h2>Redirecting to Rahnoma...</h2>
+    <p>If nothing happens, <a href="https://play.google.com/store/apps/details?id=com.rahnoma.app">click here to download the app</a>.</p>
+</body>
+</html>
